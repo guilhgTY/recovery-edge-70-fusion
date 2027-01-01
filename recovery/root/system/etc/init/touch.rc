@@ -1,0 +1,9 @@
+on early-boot
+    start touch_load
+
+service touch_load /system/bin/sh /touch/load.sh
+    user root
+    group root
+    seclabel u:r:recovery:s0
+    oneshot
+    disabled
